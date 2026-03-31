@@ -4,7 +4,7 @@
 
 ## Requirement
 
-* NodeJS v20.6.1
+* NodeJS v20.6.1lll
 * Sqlite или PostgreSQL
 
 ## Commands
